@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated: July 31, 2026**
+**Last updated: August 4, 2026**
 
 SnoreAway ("we", "us") operates the SnoreAway mobile app. This page explains how we collect, use, and share your personal data.
 
@@ -12,7 +12,7 @@ SnoreAway ("we", "us") operates the SnoreAway mobile app. This page explains how
 - **Questionnaire**: Your answers to the snoring assessment.
 - **Wellness Data**: Check-in records, sleep observations, and cycle feedback.
 - **Feedback**: Bug reports and support messages.
-- **Automatically**: Subscription status and anonymous app user ID (via RevenueCat).
+- **Automatically**: Subscription status and app user ID (via RevenueCat — anonymous before you sign in, linked to your account after sign-in); a randomly generated device identifier used only for anonymous usage-rate limiting.
 
 ## Data We Do NOT Collect
 
@@ -26,7 +26,6 @@ SnoreAway ("we", "us") operates the SnoreAway mobile app. This page explains how
 - Generate personalized wellness analysis and plans
 - Track your progress through wellness cycles
 - Manage and restore your subscription
-- Fix crashes and improve stability
 - Respond to your feedback and support requests
 
 ## Health Disclaimer
@@ -38,23 +37,23 @@ SnoreAway provides wellness and lifestyle suggestions only. It does **not** prov
 | Service | Purpose |
 |---------|---------|
 | Supabase | Database and authentication |
-| RevenueCat | Subscription management (processes subscription status and anonymous user ID) |
-| Third-party AI service | Generating wellness analysis and plans |
+| RevenueCat | Subscription management (processes subscription status and app user ID) |
+| DeepSeek | AI generation of wellness analysis and plans (receives only anonymized data) |
 | Apple | Sign in with Apple |
 
 We share only the minimum data necessary. We do not sell your data.
 
 ## AI Processing
 
-We use a third-party AI service to generate wellness analysis and plans. Only anonymized information (no names or email addresses) is sent. Per the AI provider's policy, your data is not used to train their models.
+We use DeepSeek, a third-party AI service based in China, to generate wellness analysis and plans. Only anonymized information (age, gender, and questionnaire answers — no names or email addresses) is sent. Per the provider's policy, your data is not used to train their models.
 
 ## International Data Transfers
 
-Your data may be processed on servers located outside your country of residence. We take reasonable steps to ensure such transfers comply with applicable data protection laws.
+Your data may be processed on servers located outside your country of residence. In particular, anonymized questionnaire data (age, gender, and answers) is transferred to DeepSeek (based in China) solely to generate your wellness analysis and plans. We take reasonable steps to ensure such transfers comply with applicable data protection laws.
 
 ## Your Rights
 
-- **Access**: Contact us to request a copy of your data.
+- **Access**: Export a copy of your data at any time from Profile → Export Data, or contact us to request a copy.
 - **Delete**: Delete your account and all associated data at any time from Profile → Delete Account. Deletion is immediate.
 - **Withdraw Consent**: Delete your account at any time.
 
@@ -79,4 +78,3 @@ We do not knowingly collect data from children below the applicable legal age in
 **Data Controller**: SnoreAway
 
 Email: [johnny97young@gmail.com](mailto:johnny97young@gmail.com)
-
