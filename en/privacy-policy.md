@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated: July 15, 2026**
+**Last updated: July 31, 2026**
 
 SnoreAway ("we", "us") operates the SnoreAway mobile app. This page explains how we collect, use, and share your personal data.
 
@@ -8,6 +8,7 @@ SnoreAway ("we", "us") operates the SnoreAway mobile app. This page explains how
 
 - **Account**: Email address or Apple ID (unique identifier and, if you choose to share it, your email).
 - **Profile**: Display name, gender, birth year (optional).
+- **Body Metrics**: Height and weight (both optional), used to calculate BMI, inform you about the connection between weight and snoring when you are above the healthy range, and record your weight trend.
 - **Questionnaire**: Your answers to the snoring assessment.
 - **Wellness Data**: Check-in records, sleep observations, and cycle feedback.
 - **Feedback**: Bug reports and support messages.
@@ -78,3 +79,4 @@ We do not knowingly collect data from children below the applicable legal age in
 **Data Controller**: SnoreAway
 
 Email: [johnny97young@gmail.com](mailto:johnny97young@gmail.com)
+
