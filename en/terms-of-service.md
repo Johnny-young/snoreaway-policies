@@ -28,7 +28,7 @@ You are responsible for your account credentials. Provide accurate information. 
 
 ## 5. Subscriptions
 
-Premium features are available through an auto-renewing subscription:
+Premium features are available through an auto-renewing subscription, offered in monthly and annual periods. Specific pricing is as displayed on the in-app purchase page.
 
 - Payment is charged to your Apple ID at confirmation of purchase.
 - Your subscription will automatically renew unless auto-renew is turned off at least 24 hours before the end of the current period.

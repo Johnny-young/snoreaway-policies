@@ -12,7 +12,9 @@ SnoreAway ("we", "us") operates the SnoreAway mobile app. This page explains how
 - **Questionnaire**: Your answers to the snoring assessment.
 - **Wellness Data**: Check-in records, sleep observations, and cycle feedback.
 - **Feedback**: Bug reports and support messages.
-- **Automatically**: Subscription status and app user ID (via RevenueCat — anonymous before you sign in, linked to your account after sign-in); a randomly generated device identifier used only for anonymous usage-rate limiting.
+- **Automatically**: Subscription status and app user ID (via RevenueCat — anonymous before you sign in, linked to your account after sign-in). Anonymous usage-rate limiting is based solely on your anonymous account identifier; we do not log IP addresses or device identifiers.
+
+**Anonymous Accounts**: If you use the App without registering, your data is stored in the cloud under an anonymous account created automatically by the system. When you later register and sign in, this data is automatically merged into your account.
 
 ## Data We Do NOT Collect
 
@@ -45,17 +47,17 @@ We share only the minimum data necessary. We do not sell your data.
 
 ## AI Processing
 
-We use DeepSeek, a third-party AI service based in China, to generate wellness analysis and plans. Only anonymized information (age, gender, and questionnaire answers — no names or email addresses) is sent. Per the provider's policy, your data is not used to train their models.
+We use DeepSeek, a third-party AI service based in China, to generate wellness analysis and plans. The data sent to DeepSeek includes: your questionnaire answers, age, gender, snoring pattern classification result, daily check-in and observation records, and cycle feedback content (including any free-text notes you enter). It does **not** include your user ID, name, or email address. Please do not enter personally identifiable information in free-text fields such as notes. Per the provider's policy, your data is not used to train their models.
 
 ## International Data Transfers
 
-Your data may be processed on servers located outside your country of residence. In particular, anonymized questionnaire data (age, gender, and answers) is transferred to DeepSeek (based in China) solely to generate your wellness analysis and plans. We take reasonable steps to ensure such transfers comply with applicable data protection laws.
+Your data may be processed on servers located outside your country of residence. In particular, the anonymized data listed under "AI Processing" above is transferred to DeepSeek (based in China) solely to generate your wellness analysis and plans. We take reasonable steps to ensure such transfers comply with applicable data protection laws.
 
 ## Your Rights
 
 - **Access**: Export a copy of your data at any time from Profile → Export Data, or contact us to request a copy.
 - **Delete**: Delete your account and all associated data at any time from Profile → Delete Account. Deletion is immediate.
-- **Withdraw Consent**: Delete your account at any time.
+- **Withdraw Consent**: Withdraw your consent at any time in the App's Settings — no account deletion required.
 
 ## Data Security
 
