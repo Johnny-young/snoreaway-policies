@@ -1,6 +1,6 @@
 # Terms of Service
 
-**Last updated: July 15, 2026**
+**Last updated: December 4, 2026**
 
 ## 1. Acceptance
 
@@ -8,7 +8,7 @@ By using SnoreAway, you agree to these Terms. If you do not agree, do not use th
 
 ## 2. Service Description
 
-SnoreAway provides wellness and lifestyle suggestions based on traditional health principles. The App offers a questionnaire, AI-generated analysis, wellness plans, daily check-ins, and cycle summaries.
+SnoreAway provides wellness and lifestyle suggestions based on traditional health principles. The App offers a questionnaire, personalized analysis, wellness plans, daily check-ins, on-device overnight snoring tracking (zero audio stored), and 30-day progress reviews.
 
 This App does **not** provide medical diagnosis, treatment, prescription, or emergency medical services.
 
@@ -35,7 +35,7 @@ Premium features are available through an auto-renewing subscription, offered in
 - You can manage and cancel subscriptions in your Apple ID account settings, or via the "Manage Subscription" option in the App.
 - Any unused portion of a free trial (if offered) is forfeited when you purchase a subscription.
 
-Free users may be subject to usage limits as displayed in the App.
+Free users receive the assessment, basic analysis, and plan preview within in-app limits. After a subscription expires, existing snoring history remains read-only while new tracking, check-ins, and reviews require an active subscription.
 
 For refund requests, please submit a claim through Apple's official refund page at [reportaproblem.apple.com](https://reportaproblem.apple.com).
 

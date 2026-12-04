@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated: August 4, 2026**
+**Last updated: December 4, 2026**
 
 SnoreAway ("we", "us") operates the SnoreAway mobile app. This page explains how we collect, use, and share your personal data.
 
@@ -10,18 +10,17 @@ SnoreAway ("we", "us") operates the SnoreAway mobile app. This page explains how
 - **Profile**: Display name, gender, birth year (optional).
 - **Body Metrics**: Height and weight (both optional), used to calculate BMI, inform you about the connection between weight and snoring when you are above the healthy range, and record your weight trend.
 - **Questionnaire**: Your answers to the snoring assessment.
-- **Wellness Data**: Check-in records, sleep observations, and cycle feedback.
+- **Wellness & Snore Stats**: Check-in records, 30-day review feedback, and numeric overnight snoring summaries (duration, score, and minute-level intensity — no audio).
 - **Feedback**: Bug reports and support messages.
-- **Automatically**: Subscription status and app user ID (via RevenueCat — anonymous before you sign in, linked to your account after sign-in). Anonymous usage-rate limiting is based solely on your anonymous account identifier; we do not log IP addresses or device identifiers.
+- **Automatically**: Subscription status and app user ID via RevenueCat (anonymous before sign-in), plus anonymized crash diagnostics via Sentry (not linked to your identity; personal and health fields are scrubbed). We do not log IP addresses or advertising identifiers.
 
 **Anonymous Accounts**: If you use the App without registering, your data is stored in the cloud under an anonymous account created automatically by the system. When you later register and sign in, this data is automatically merged into your account.
 
 ## Data We Do NOT Collect
 
-- Microphone or audio recordings
+- Audio recordings (overnight snore tracking runs locally via Apple's on-device SoundAnalysis in memory only; audio is immediately discarded and never saved or uploaded)
 - Precise location (GPS)
 - Contacts, photos, or media
-- Data from children under the applicable legal age
 
 ## How We Use Your Data
 
@@ -41,6 +40,7 @@ SnoreAway provides wellness and lifestyle suggestions only. It does **not** prov
 | Supabase | Database and authentication |
 | RevenueCat | Subscription management (processes subscription status and app user ID) |
 | DeepSeek | AI generation of wellness analysis and plans (receives only anonymized data) |
+| Sentry | Anonymized crash diagnostics (unlinked to user identity; no PII or health data) |
 | Apple | Sign in with Apple |
 
 We share only the minimum data necessary. We do not sell your data.
