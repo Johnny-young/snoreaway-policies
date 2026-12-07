@@ -6,7 +6,7 @@ Need help with your account, subscription, or overnight snoring tracking? Contac
 
 - **Email**: [johnny97young@gmail.com](mailto:johnny97young@gmail.com)
 - **Manage or Cancel Subscription**: Open **iOS Settings → Apple ID → Subscriptions → SnoreAway**, or tap **Profile → Manage Subscription** inside the app.
-- **Restore Purchases**: Open the paywall or **Profile → Restore Purchases** while signed in with the same Apple ID.
+- **Restore Purchases**: Open the subscription screen (or **Profile → Explore SnoreAway Pro**) and tap **Restore Purchases** while signed in with the same Apple ID.
 - **Export Data or Delete Account**: Open **Profile → Export My Data** or **Profile → Delete Account** in the app (all account data is removed immediately and Apple ID authorization is revoked).
 - **Privacy Guarantee**: Overnight snore tracking runs 100% on-device via Apple SoundAnalysis — no bedroom audio is ever recorded, saved, or uploaded.
 

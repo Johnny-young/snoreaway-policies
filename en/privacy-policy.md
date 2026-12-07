@@ -1,82 +1,63 @@
 # Privacy Policy
 
-**Last updated: December 4, 2026**
+**Last updated: December 7, 2026**
 
-SnoreAway ("we", "us") operates the SnoreAway mobile app. This page explains how we collect, use, and share your personal data.
+This policy explains how the operator of SnoreAway handles personal data when you use the SnoreAway app. You can contact us at the email address below.
 
-## Data We Collect
+## What we process and why
 
-- **Account**: Email address or Apple ID (unique identifier and, if you choose to share it, your email).
-- **Profile**: Display name, gender, birth year (optional).
-- **Body Metrics**: Height and weight (both optional), used to calculate BMI, inform you about the connection between weight and snoring when you are above the healthy range, and record your weight trend.
-- **Questionnaire**: Your answers to the snoring assessment.
-- **Wellness & Snore Stats**: Check-in records, 30-day review feedback, and numeric overnight snoring summaries (duration, score, and minute-level intensity — no audio).
-- **Feedback**: Bug reports and support messages.
-- **Automatically**: Subscription status and app user ID via RevenueCat (anonymous before sign-in), plus anonymized crash diagnostics via Sentry (not linked to your identity; personal and health fields are scrubbed). We do not log IP addresses or advertising identifiers.
+- **Account and profile.** We use your account ID, login email, and the identifier and any email you choose to share through Sign in with Apple to sign you in and manage your account. Your display name is optional. Your age is stored on our servers as your birth year, and you can update your display name, sex, and age anytime in Profile → Edit Profile.
+- **Assessment and care plans.** Sex, birth year, goals, and questionnaire answers help us match lifestyle suggestions. Height and weight are optional and help us calculate BMI and tailor suggestions. Your assessments, results, active and archived care plans are saved to your account, including a guest account created when you complete an assessment. The usual bedtime you enter during onboarding stays on your device and is not uploaded to our servers.
+- **Night tracking and progress.** When you start tracking, the app uses your microphone with on-device iOS sound analysis to measure snoring intensity in device memory in real time. Raw audio is never recorded, saved to a file, or uploaded. Numeric results such as the date, start and end times, duration, snoring duration, score, and minute-level intensity sync to your account. Check-in and night tracking requests include your device timezone so records are grouped under your local calendar date. We use these records to display your history, track trends, and generate 30-day reviews.
+- **Subscription.** We use app user identifiers, purchase history, plan changes, offer codes, and subscription status to verify, manage, and restore access. Apple processes payments and billing; we do not receive your payment card details.
+- **Support and diagnostics.** We use feedback you send, any optional contact email you provide, and basic device and app metadata (app version, OS and OS version, locale, and timezone) to provide support and investigate issues. Crash and app session diagnostics help us investigate errors and improve stability. We disable Sentry’s default collection of personal information and scrub error events and diagnostic breadcrumbs.
 
-**Anonymous Accounts**: If you use the App without registering, your data is stored in the cloud under an anonymous account created automatically by the system. When you later register and sign in, this data is automatically merged into your account.
+When you register a new account, your current guest assessment and plan can carry over. When you sign in to an existing account, that account’s records and active plan take precedence.
 
-## Data We Do NOT Collect
+## On-device storage and permissions
 
-- Audio recordings (overnight snore tracking runs locally via Apple's on-device SoundAnalysis in memory only; audio is immediately discarded and never saved or uploaded)
-- Precise location (GPS)
-- Contacts, photos, or media
+- **Microphone access.** Used only when you start night tracking for real-time on-device sound analysis. You can turn off microphone access anytime in iOS Settings.
+- **Notifications.** Used only to schedule optional on-device reminders (daily care reminders for Pro members and a reminder before a 7-day trial ends). The app does not use remote push notifications and does not upload push tokens or notification content to our servers. You can turn off notifications anytime in the app or iOS Settings.
+- **Local app data.** Preferences such as theme, language, text size, units, usual bedtime, and reminder time are stored on your device. During overnight tracking, numeric progress drafts are saved locally for crash or interruption recovery, and finished numeric summaries are queued locally if you are offline until your connection returns (no raw audio is ever stored).
 
-## How We Use Your Data
+## Service providers and no ad tracking
 
-- Generate personalized wellness analysis and plans
-- Track your progress through wellness cycles
-- Manage and restore your subscription
-- Respond to your feedback and support requests
+| Provider | Data and purpose |
+|---|---|
+| Supabase | Hosts account, assessment, care plan, tracking, check-in, review, and feedback data and provides authentication. |
+| Apple | Provides Sign in with Apple and handles App Store purchases, subscriptions, and refunds. |
+| RevenueCat | Processes app user identifiers and purchase and subscription status to verify, manage, and restore access. |
+| Sentry | Processes scrubbed crash and app session diagnostics for troubleshooting and stability monitoring (not linked to your identity). |
+| DeepSeek | Processes the summaries described below, only with your opt-in consent, to generate written insights and 30-day reviews. |
 
-## Health Disclaimer
+We limit the data we send to what each provider needs for the relevant function and require data protection as applicable by law. We **do not sell personal data**, **do not show third-party ads**, and **do not track you** across other companies’ apps or websites.
 
-SnoreAway provides wellness and lifestyle suggestions only. It does **not** provide medical diagnosis, treatment, or prescription. If you experience severe or persistent snoring, suspected sleep apnea, or other health concerns, please consult a qualified healthcare professional.
+## Optional third-party AI
 
-## Third-Party Services
+If you opt in, SnoreAway sends DeepSeek your rule-based pattern and scores, severity, risk and lifestyle tags, selected goal, optional body metrics (including BMI), and matched daily core routine information to generate written insights. A 30-day review uses aggregated statistics (days elapsed, active check-in days, consistency rate, top habits, tracked nights, and first-half vs. second-half snoring averages). We exclude your name, email, user ID, raw questionnaire answers, free-text notes, and raw audio.
 
-| Service | Purpose |
-|---------|---------|
-| Supabase | Database and authentication |
-| RevenueCat | Subscription management (processes subscription status and app user ID) |
-| DeepSeek | AI generation of wellness analysis and plans (receives only anonymized data) |
-| Sentry | Anonymized crash diagnostics (unlinked to user identity; no PII or health data) |
-| Apple | Sign in with Apple |
+You can stop future AI generation and related transfers anytime in Profile → Withdraw AI Insights Consent. Existing insights remain with your account. The basic assessment, rule-based pattern, care plan, and other features you already have access to remain available.
 
-We share only the minimum data necessary. We do not sell your data.
+DeepSeek is based in China. Under the [DeepSeek Privacy Policy](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) and its [Open Platform Terms of Service](https://cdn.deepseek.com/policies/en-US/deepseek-open-platform-terms-of-service.html), processed API inputs and outputs may be used for model training and service improvement unless a separate written agreement provides otherwise.
 
-## AI Processing
+## Retention, deletion, and your rights
 
-We use DeepSeek, a third-party AI service based in China, to generate wellness analysis and plans. The data sent to DeepSeek includes: your questionnaire answers, age, gender, snoring pattern classification result, daily check-in and observation records, and cycle feedback content (including any free-text notes you enter). It does **not** include your user ID, name, or email address. Please do not enter personally identifiable information in free-text fields such as notes. Per the provider's policy, your data is not used to train their models.
+We keep the data needed to provide the service while your account exists. In Profile you can export a copy of your data, delete your account, or clear guest data. In-app exports have a cooldown (once per hour). You can also request a copy at the email address below.
 
-## International Data Transfers
+Deleting a registered account requires recent authentication (Sign in with Apple re-verification or password confirmation). When deletion succeeds, your account and all linked records in the active database (profile, membership status, assessments, analyses, care plans, check-ins, snoring records, reviews, and feedback) are removed via cascading deletion, and local session data is cleared. If you signed in with Apple, we attempt to revoke your Apple ID authorization automatically; if automatic revocation is unavailable, the app guides you to stop using Sign in with Apple in iOS Settings. For registered accounts, we separately request removal of the subscriber record from RevenueCat. Non-identifying webhook deduplication logs, scrubbed diagnostics, system backups, and records that must be kept by law follow their applicable retention rules. Apple manages its own transaction records, and deleting your account does not cancel an Apple subscription.
 
-Your data may be processed on servers located outside your country of residence. In particular, the anonymized data listed under "AI Processing" above is transferred to DeepSeek (based in China) solely to generate your wellness analysis and plans. We take reasonable steps to ensure such transfers comply with applicable data protection laws.
+Contact us to exercise applicable rights to access, correct, export, delete, restrict, or object to processing of your personal data. You may also lodge a complaint with the relevant supervisory authority where applicable.
 
-## Your Rights
+## Security and international transfers
 
-- **Access**: Export a copy of your data at any time from Profile → Export Data, or contact us to request a copy.
-- **Delete**: Delete your account and all associated data at any time from Profile → Delete Account. Deletion is immediate.
-- **Withdraw Consent**: Withdraw your consent at any time in the App's Settings — no account deletion required.
+The app transmits data over HTTPS, stores iOS sign-in credentials in Keychain, and isolates database records by account using row-level security. Service providers may process data outside your country or region. Where regulated international transfers occur, applicable data protection safeguards apply. Contact us to ask about processing locations and applicable safeguards.
 
-## Data Security
+## Legal bases and age
 
-All data is transmitted over HTTPS. Auth tokens are stored in iOS Keychain. Database access uses row-level security.
+Where applicable, we process data for account, core features, and subscription services as necessary to perform our contract, for security and diagnostics based on legitimate interests, and for optional third-party AI based on your explicit opt-in consent. The handling of health-related information is also subject to the specific rules for sensitive data in applicable jurisdictions.
 
-## Data Retention
-
-We retain your data as long as your account is active. Deleting your account immediately and permanently removes all your data from our servers.
-
-## Legal Basis (GDPR)
-
-For EEA users, we process data under: your consent, contractual necessity, and legitimate interest.
-
-## Children
-
-We do not knowingly collect data from children below the applicable legal age in their country.
+SnoreAway is designed for adults aged 18 and above. Please contact us if you believe a minor has provided personal data so we can delete it.
 
 ## Contact
 
-**Data Controller**: SnoreAway
-
-Email: [johnny97young@gmail.com](mailto:johnny97young@gmail.com)
+SnoreAway privacy contact: [johnny97young@gmail.com](mailto:johnny97young@gmail.com)

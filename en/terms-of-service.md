@@ -1,71 +1,44 @@
 # Terms of Service
 
-**Last updated: December 4, 2026**
+**Last updated: December 7, 2026**
 
-## 1. Acceptance
+## 1. Acceptance, eligibility, and accounts
 
-By using SnoreAway, you agree to these Terms. If you do not agree, do not use the App.
+By using SnoreAway, you agree to these terms. SnoreAway is designed for adults aged 18 and above and supports iOS (iPhone) devices.
 
-## 2. Service Description
+You can try an initial assessment as a guest or create a registered account using Sign in with Apple or email and password. Keep your account details accurate and your sign-in credentials secure. Guest data is tied to the anonymous session on your current device; if you uninstall the app or switch devices without registering an account, guest records may not be recoverable. You can delete your account or clear guest data anytime in Profile.
 
-SnoreAway provides wellness and lifestyle suggestions based on traditional health principles. The App offers a questionnaire, personalized analysis, wellness plans, daily check-ins, on-device overnight snoring tracking (zero audio stored), and 30-day progress reviews.
+## 2. Services, tracking limitations, and health disclaimer
 
-This App does **not** provide medical diagnosis, treatment, prescription, or emergency medical services.
+SnoreAway offers a questionnaire, lifestyle suggestions inspired by Traditional Chinese Medicine (TCM) wellness patterns and airway habits, daily check-ins, on-device iOS snoring tracking, and 30-day reviews. Third-party AI insights and reviews require your separate opt-in. See the [Privacy Policy](privacy-policy.html) for how we handle your data.
 
-## 3. Not Medical Advice — Important
+- **Not a medical device.** SnoreAway is **not a medical device** and is not intended to diagnose, treat, cure, or prevent any disease. Snoring scores, assessment results, wellness suggestions, and AI insights are for personal tracking and general wellness only. They cannot confirm or rule out sleep apnea or replace medical diagnosis, treatment, or emergency care.
+- **Safety notice.** AI insights may be inaccurate, incomplete, or unsuitable for you. Choose exercises, acupressure, herbal teas, and other activities based on your own circumstances. If you are pregnant, nursing, have a medical condition, take medication, or have herb or food allergies, consult a healthcare professional before trying new routines or herbal teas. Stop immediately and seek medical advice if you feel unwell. If you snore persistently or heavily, someone notices pauses in your breathing during sleep, you often wake up gasping, or you experience severe daytime sleepiness, seek a medical evaluation promptly.
+- **On-device tracking limitations.** Night tracking relies on your iPhone’s microphone and on-device sound analysis. Results can be affected by ambient noise, a partner’s snoring, and phone placement. A session must run at least 30 minutes to be saved (and stops automatically at 12 hours). If your phone is unplugged and battery drops to 15%, tracking stops automatically and saves eligible progress to protect your morning alarm.
 
-SnoreAway provides wellness and lifestyle suggestions only. It does **not** provide medical diagnosis, treatment, or prescription.
+## 3. Subscriptions, trials, cancellation, and feature access
 
-AI-generated content may be inaccurate, incomplete, or not applicable to your specific circumstances. You should not rely solely on this App to make health decisions.
+SnoreAway Pro offers monthly and annual auto-renewing subscriptions (monthly subscribers can upgrade to annual in the app). Before you confirm purchase, the App Store shows the price, billing period, and any applicable offer. Eligible first-time subscribers may receive a 7-day free trial of the annual plan. Check the purchase screen for your eligibility and post-trial price.
 
-SnoreAway does not guarantee any specific outcome and does not guarantee the improvement, prevention, or cure of any disease or health condition.
+- Apple charges your Apple Account. After a free trial ends, the subscription converts to a paid plan and renews automatically under the terms shown at purchase until cancelled.
+- View, change, or cancel your subscription in [Apple’s subscription settings](https://apps.apple.com/account/subscriptions) or via Profile → Manage Subscription. Cancel at least 24 hours before the end of the trial or current billing period to avoid the next charge. If notifications are enabled, the app schedules an on-device reminder before a trial ends, but your subscription status and cancellation are governed solely by Apple’s subscription settings. Deleting your SnoreAway account does not cancel an Apple subscription.
+- You can restore purchases or redeem App Store offer codes on the subscription screen. If a renewal payment fails, update your payment method during Apple’s billing grace period to keep access. Request refunds through [Apple’s refund page](https://reportaproblem.apple.com); Apple handles refund requests under its applicable rules.
 
-If you experience severe or persistent snoring, suspected sleep apnea, or other health concerns, please consult a qualified healthcare professional.
+**Free vs. Pro access:**
+- **Free access** includes assessments within app limits (1 assessment as a guest; 1 assessment every 24 hours for signed-in free accounts), full rule-based pattern analysis, a care plan preview with one full core routine to try, and—once signed in—on-device night tracking, full single-night reports, and the past 7 days of snoring records and trends.
+- **SnoreAway Pro** unlocks full 6-category care plans and routine swaps, daily check-ins, optional local care reminders, 14/30-day trends and full history archives, 30-day reviews once a plan reaches 30 days, and unlimited retakes subject to reasonable anti-abuse limits.
+- **After a subscription expires**, you can still view past assessments and the past 7 days of snoring records. Older snoring records remain stored in your account and become accessible in the app again if you resubscribe, or anytime via data export.
 
-## 4. Account
+## 4. Acceptable use and intellectual property
 
-You are responsible for your account credentials. Provide accurate information. You may delete your account at any time.
+Use the app lawfully. Do not disrupt the service, scrape content, upload malicious material, or bypass usage or access limits. The app’s software, design, branding, and wellness content belong to SnoreAway or its licensors. These terms grant you a limited license to use the app for personal, non-commercial purposes.
 
-## 5. Subscriptions
+## 5. Termination, liability, and changes
 
-Premium features are available through an auto-renewing subscription, offered in monthly and annual periods. Specific pricing is as displayed on the in-app purchase page.
+We may limit or end access for violations of these terms or abuse as allowed by applicable law. The app is provided on an “as available” basis, and we do not guarantee specific wellness or snoring outcomes. Limitations of liability apply only to the extent permitted by law, and your statutory consumer rights remain protected.
 
-- Payment is charged to your Apple ID at confirmation of purchase.
-- Your subscription will automatically renew unless auto-renew is turned off at least 24 hours before the end of the current period.
-- You can manage and cancel subscriptions in your Apple ID account settings, or via the "Manage Subscription" option in the App.
-- Any unused portion of a free trial (if offered) is forfeited when you purchase a subscription.
+We will update these terms and notify you of material changes, and ask for your agreement where applicable law requires it.
 
-Free users receive the assessment, basic analysis, and plan preview within in-app limits. After a subscription expires, existing snoring history remains read-only while new tracking, check-ins, and reviews require an active subscription.
+## 6. Contact
 
-For refund requests, please submit a claim through Apple's official refund page at [reportaproblem.apple.com](https://reportaproblem.apple.com).
-
-## 6. Acceptable Use
-
-You agree not to:
-- Use the App for any unlawful purpose
-- Attempt to bypass usage limits through automated means
-- Upload malicious content or attempt to disrupt the service
-
-## 7. Intellectual Property
-
-The App's software, design, branding, and content are owned by SnoreAway. The wellness methods database is based on public traditional health knowledge.
-
-## 8. Termination
-
-We reserve the right to suspend or terminate your account if you violate these Terms.
-
-## 9. Limitation of Liability
-
-To the maximum extent permitted by law, SnoreAway shall not be liable for any indirect, incidental, or consequential damages. The App is provided "as is" without warranties of any kind.
-
-SnoreAway does not guarantee that the App will improve, prevent, or cure any disease or health condition.
-
-## 10. Changes
-
-We may update these Terms. Continued use after changes constitutes acceptance.
-
-## 11. Contact
-
-SnoreAway Support
-
-Email: [johnny97young@gmail.com](mailto:johnny97young@gmail.com)
+SnoreAway Support: [johnny97young@gmail.com](mailto:johnny97young@gmail.com)
