@@ -28,15 +28,15 @@ When you register a new account, your current guest assessment and plan can carr
 | Apple | Provides Sign in with Apple and handles App Store purchases, subscriptions, and refunds. |
 | RevenueCat | Processes app user identifiers and purchase and subscription status to verify, manage, and restore access. |
 | Sentry | Processes scrubbed crash and app session diagnostics for troubleshooting and stability monitoring (not linked to your identity). |
-| DeepSeek | Processes the summaries described below, only with your opt-in consent, to generate written insights and 30-day reviews. |
+| DeepSeek | Processes the de-identified summaries described below with your consent when you submit an assessment or request a 30-day review to generate written insights. |
 
 We limit the data we send to what each provider needs for the relevant function and require data protection as applicable by law. We **do not sell personal data**, **do not show third-party ads**, and **do not track you** across other companies’ apps or websites.
 
-## Optional third-party AI
+## Third-party AI written insights
 
-If you opt in, SnoreAway sends DeepSeek your rule-based pattern and scores, severity, risk and lifestyle tags, selected goal, optional body metrics (including BMI), and matched daily core routine information to generate written insights. A 30-day review uses aggregated statistics (days elapsed, active check-in days, consistency rate, top habits, tracked nights, and first-half vs. second-half snoring averages). We exclude your name, email, user ID, raw questionnaire answers, free-text notes, and raw audio.
+When you submit an assessment or request a 30-day review, SnoreAway sends DeepSeek your rule-based pattern and scores, severity, risk and lifestyle tags, selected goal, optional body metrics (including BMI), and matched daily core routine information to generate written insights. A 30-day review uses aggregated statistics (days elapsed, active check-in days, consistency rate, top habits, tracked nights, and first-half vs. second-half snoring averages). We exclude your name, email, user ID, raw questionnaire answers, free-text notes, and raw audio.
 
-You can stop future AI generation and related transfers anytime in Profile → Withdraw AI Insights Consent. Existing insights remain with your account. The basic assessment, rule-based pattern, care plan, and other features you already have access to remain available.
+You can stop future transfers for report retries and 30-day reviews anytime in Profile → Withdraw AI Insights Consent. Existing insights, your care plan, and other features you already have access to remain available. Submitting a new assessment or requesting a review later re-enables consent as shown on screen.
 
 DeepSeek is based in China. Under the [DeepSeek Privacy Policy](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) and its [Open Platform Terms of Service](https://cdn.deepseek.com/policies/en-US/deepseek-open-platform-terms-of-service.html), processed API inputs and outputs may be used for model training and service improvement unless a separate written agreement provides otherwise.
 
@@ -54,7 +54,7 @@ The app transmits data over HTTPS, stores iOS sign-in credentials in Keychain, a
 
 ## Legal bases and age
 
-Where applicable, we process data for account, core features, and subscription services as necessary to perform our contract, for security and diagnostics based on legitimate interests, and for optional third-party AI based on your explicit opt-in consent. The handling of health-related information is also subject to the specific rules for sensitive data in applicable jurisdictions.
+Where applicable, we process data for account, core features, and subscription services as necessary to perform our contract, for security and diagnostics based on legitimate interests, and for third-party AI written insights based on your consent. The handling of health-related information is also subject to the specific rules for sensitive data in applicable jurisdictions.
 
 SnoreAway is designed for adults aged 18 and above. Please contact us if you believe a minor has provided personal data so we can delete it.
 
