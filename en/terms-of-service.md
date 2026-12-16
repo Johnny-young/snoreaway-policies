@@ -26,7 +26,7 @@ SnoreAway Pro offers monthly and annual auto-renewing subscriptions (monthly sub
 
 **Free vs. Pro access:**
 - **Free access** includes assessments within app limits (1 assessment as a guest; 1 assessment every 24 hours for signed-in free accounts), full pattern analysis reports, a care plan preview with one full core routine to try, and—once signed in—on-device night tracking, full single-night reports, and the past 7 days of snoring records and trends (or your 3 most recent nights if none fall within the past 7 days).
-- **SnoreAway Pro** unlocks full 6-category care plans and routine swaps, daily check-ins, optional local care reminders, 14/30-day trends and full history archives, recurring 30-day reviews every 30 days on a plan (with optional cycle feedback and one-tap routine tweaks), and unlimited retakes subject to reasonable anti-abuse limits.
+- **SnoreAway Pro** unlocks full 6-category care plans and routine swaps, daily check-ins, optional local care reminders, 14/30-day trends and full history archives, recurring 30-day reviews every 30 days on a plan (with optional cycle feedback), and unlimited retakes subject to reasonable anti-abuse limits.
 - **After a subscription expires**, you can still view past assessments, archived plan summaries, and the past 7 days of snoring records (or your 3 most recent nights if none fall within the past 7 days). Older snoring records remain stored in your account and become accessible in the app again if you resubscribe, or anytime via data export.
 
 ## 4. Acceptable use and intellectual property
